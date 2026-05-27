@@ -31,7 +31,7 @@ A full-stack e-commerce web application for sustainable disposable food utensils
 > **Final Year Project** — A full-stack e-commerce web application for eco-friendly disposable products,
 > built for restaurants, food businesses, and everyday consumers in Pakistan.
 
-**[View Live Website](https://your-frontend-link.netlify.app)**
+**[View Live Website](https://AMAN-X12.github.io/ecodisposables/ecodisposables_fixed/frontend/Home.html)**
 
 <br/>
 
