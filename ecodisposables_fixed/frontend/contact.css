@@ -1,0 +1,159 @@
+/* Import Fonts and Reset */
+@import url('https://fonts.googleapis.com/css2?family=Rakkas&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    background: linear-gradient(-156deg, #70D970, #114511);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+/* --- Header & Nav Styles (Copied from your other CSS files) --- */
+.HeaderImg img { width: 100%; height: 466px; object-fit: cover; opacity: 90%; display: block; }
+.searchBar { width: 388px; margin-left: auto; margin-top: 5px; background-color: #87cda5; border-radius: 50px; padding: 10px 55px 10px 0; text-align: right; color: #004d00; }
+.titleNAme { margin-top: -61px; text-align: center; }
+.titleNAme h1 { font-family: "Rakkas", serif; font-size: 79px; margin: 0; background: linear-gradient(97deg, #085308, #21AA21); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-shadow: 1px 1px 2px rgba(0,0,0,0.5); }
+nav { background: #227022; display: flex; justify-content: center; gap: 12%; padding: 22px 0; position: sticky; top: 0; z-index: 999; }
+nav a { color: white; text-decoration: none; font-family: 'Rakkas', serif; font-size: x-large; }
+
+/* --- CONTACT PAGE SPECIFIC --- */
+.contact-container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.page-title {
+    text-align: center;
+    font-family: "Rakkas", serif;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.page-subtitle {
+    text-align: center;
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 40px;
+    color: #e0ffe0;
+}
+
+.contact-content {
+    display: flex;
+    gap: 40px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Left Side */
+.contact-info-box {
+    flex: 1;
+    background: #2e8b57;
+    padding: 40px;
+    color: white;
+}
+
+.contact-info-box h3 { font-size: 24px; margin-bottom: 15px; font-family: 'Rakkas', serif; }
+.info-item { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; font-size: 16px; }
+.social-links { margin-top: 40px; }
+.social-links a { color: white; font-size: 24px; margin-right: 20px; transition: 0.3s; }
+.social-links a:hover { color: #b5ffb5; }
+
+/* Right Side (Form) */
+.contact-form {
+    flex: 1.5;
+    padding: 40px;
+    color: #333;
+}
+
+.contact-form h3 { color: #0f3d18; font-size: 24px; margin-bottom: 20px; font-family: 'Rakkas', serif; }
+.contact-form label { display: block; font-weight: 600; margin-bottom: 5px; margin-top: 15px; }
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f9f9f9;
+    font-family: 'Poppins', sans-serif;
+}
+.contact-form button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    background: #0f3d18;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-form button:hover { background: #1a6b2a; }
+
+/* --- Footer Styles (Simplified version of yours) --- */
+.footer { background-color: #0f3d18; padding: 60px 20px; margin-top: 50px; }
+.footer-container { display: flex; justify-content: space-between; max-width: 1200px; margin: auto; color: white; }
+.footer-links a { color: white; text-decoration: none; }
+.footer ul { list-style: none; padding: 0; }
+
+
+
+/* Container for the top buttons */
+.top-actions {
+    position: absolute;
+    top: 20px;   /* Distance from top */
+    right: 40px; /* Distance from right */
+    display: flex;
+    gap: 30px;   /* Space between the two buttons */
+    z-index: 1000; /* Ensures it sits on top of the image */
+    background: rgba(255, 255, 255, 0.6); /* Semi-transparent background */
+    padding: 10px 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px); /* Adds a nice blur effect behind buttons */
+}
+
+/* Individual Button Style */
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #0f3d18; /* Dark Green text to match theme */
+    transition: transform 0.2s ease;
+}
+
+.action-btn:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+    opacity: 0.9;
+}
+
+/* Icon Style */
+.action-btn i {
+    font-size: 24px;
+    color: #2e8b57; /* Using your specific green shade */
+}
+
+/* Text formatting */
+.btn-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    font-family: 'Poppins', sans-serif;
+    font-style: italic;
+}
+
+.top-line {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.bot-line {
+    font-size: 18px;
+    font-weight: 700; /* Bold for 'Account' and 'Here' */
+    text-decoration: underline; /* Adds the underline seen in image */
+    text-decoration-color: #2e8b57;
+}

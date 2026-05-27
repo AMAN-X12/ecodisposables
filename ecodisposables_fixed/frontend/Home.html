@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoDisposables — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="shared.css">
+  <style>
+    /* Hero tagline */
+    .hero-tagline {
+      text-align: center;
+      padding: 48px 20px 10px;
+      background: linear-gradient(180deg, #c8efd4 0%, var(--green-pale) 100%);
+    }
+    .hero-tagline h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 4vw, 48px);
+      color: var(--green-dark);
+      font-style: italic;
+      margin-bottom: 16px;
+    }
+    .hero-tagline p {
+      font-size: 18px;
+      color: var(--text-mid);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* Categories section */
+    .section-heading {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(26px, 3.5vw, 42px);
+      color: var(--green-dark);
+      margin: 56px 0 32px;
+      font-style: italic;
+    }
+
+    .categories-grid {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px 56px;
+    }
+
+    .cat-box {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      overflow: hidden;
+      width: 320px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: default;
+    }
+    .cat-box:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-md);
+    }
+    .cat-box img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .cat-box-body {
+      padding: 18px 20px 22px;
+    }
+    .cat-box-body h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+    .cat-box-body p {
+      font-size: 14px;
+      color: var(--text-mid);
+      line-height: 1.6;
+    }
+
+    /* Promo banner */
+    .promo {
+      background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+      color: #fff;
+      text-align: center;
+      padding: 64px 24px;
+      margin: 0 24px 80px;
+      border-radius: 20px;
+      max-width: 1152px;
+      margin-left: auto;
+      margin-right: auto;
+      margin-bottom: 80px;
+    }
+    .promo h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 4vw, 48px);
+      margin-bottom: 16px;
+    }
+    .promo p {
+      font-size: 18px;
+      opacity: 0.88;
+      margin-bottom: 32px;
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .promo .btn-primary {
+      background: var(--accent);
+      color: var(--green-dark);
+      font-size: 16px;
+    }
+    .promo .btn-primary:hover { background: #f5d060; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="HeaderImg">
+      <img src="Header.jpeg" alt="EcoDisposables Header" />
+    </div>
+
+    <div class="top-actions">
+      <a href="Form.html" class="action-btn">
+        <i class="fa-solid fa-user"></i>
+        <div class="btn-text">
+          <span class="top-line">Sign in</span>
+          <span class="bot-line">Account</span>
+        </div>
+      </a>
+      <a href="cart.html" class="action-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <div class="btn-text">
+          <span class="top-line">View</span>
+          <span class="bot-line">Cart</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="titleNAme">
+      <h1>ECODISPOSABLES</h1>
+    </div>
+  </header>
+
+  <nav>
+    <a href="Home.html" class="active">Home</a>
+    <a href="Product.html">Products</a>
+    <a href="about us.html">About</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <!-- Hero tagline -->
+  <div class="hero-tagline">
+    <h2>Sustainable Disposables</h2>
+    <p>Eco-friendly, durable, and convenient packaging for every restaurant and food service. Explore our high-quality disposable boxes, cups, trays, and more.</p>
+  </div>
+
+  <!-- Categories -->
+  <h2 class="section-heading">Popular Disposable Categories</h2>
+  <div class="categories-grid">
+    <div class="cat-box">
+      <img src="Pic1.jpeg" alt="Food Containers">
+      <div class="cat-box-body">
+        <h3>Food Containers</h3>
+        <p>Durable, leak-proof takeaway boxes for every type of meal.</p>
+      </div>
+    </div>
+    <div class="cat-box">
+      <img src="Pic2.jpeg" alt="Eco-Friendly Packaging">
+      <div class="cat-box-body">
+        <h3>Eco-Friendly Packaging</h3>
+        <p>Biodegradable cups, bowls, trays, and kraft boxes for green businesses.</p>
+      </div>
+    </div>
+    <div class="cat-box">
+      <img src="Pic3.jpeg" alt="Meal Prep Trays">
+      <div class="cat-box-body">
+        <h3>Meal Prep Trays</h3>
+        <p>Transparent disposable trays for sandwiches and meal packs.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promo banner -->
+  <div class="promo">
+    <h2>Ditch the Plastic</h2>
+    <p>Choose high-quality eco disposables for your business and help build a greener future.</p>
+    <button class="btn-primary" onclick="window.location.href='about us.html'">Learn More</button>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <img src="logo.png" alt="EcoDisposables Logo" class="footer-logo">
+        <p class="footer-desc">EcoDisposables provides high-quality, eco-friendly tableware solutions for businesses and restaurants, promoting sustainability one meal at a time.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Useful Links</h3>
+        <ul class="footer-links">
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="returns.html">Returns</a></li>
+          <li><a href="Form.html">Sign In</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Details</h3>
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-location-dot"></i><span>123 Street, Islamabad, Pakistan</span></li>
+          <li><i class="fa-solid fa-phone"></i><span>0312-1234567</span></li>
+          <li><i class="fa-solid fa-envelope"></i><span>info@ecodisposables.pk</span></li>
+        </ul>
+        <h3 class="follow-heading">Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 EcoDisposables. All rights reserved.</div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/AMAN-X12/Enterprise-Ai-customer-assistant-agentic-bot-Saas@main/static/widget.js"></script>  
+</body>
+</html>

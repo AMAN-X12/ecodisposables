@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart — EcoDisposables</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="shared.css">
+  <style>
+    .page-hero { text-align: center; padding: 48px 24px 36px; background: linear-gradient(180deg, #c8efd4 0%, var(--green-pale) 100%); }
+    .page-hero h2 { font-family: 'Playfair Display', serif; font-size: 40px; color: var(--green-dark); font-style: italic; }
+
+    .cart-wrapper {
+      max-width: 900px;
+      margin: 48px auto 80px;
+      padding: 0 24px;
+    }
+
+    .cart-table-wrap {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    thead tr { background: var(--green-dark); color: #fff; }
+    th { padding: 16px 20px; text-align: left; font-size: 14px; font-weight: 700; letter-spacing: 0.5px; }
+    td { padding: 16px 20px; border-bottom: 1px solid #f0f0f0; font-size: 15px; vertical-align: middle; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--green-pale); }
+
+    td img { width: 54px; height: 54px; object-fit: cover; border-radius: 8px; vertical-align: middle; margin-right: 12px; }
+
+    .product-cell { display: flex; align-items: center; }
+
+    .cart-summary {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      padding: 28px 32px;
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .grand-total-label {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      color: var(--green-dark);
+    }
+    .grand-total-label span { color: var(--green-bright); }
+
+    .checkout-btn {
+      background: var(--green-dark);
+      color: #fff;
+      padding: 14px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'Raleway', sans-serif;
+      transition: background 0.2s;
+    }
+    .checkout-btn:hover { background: var(--green-bright); }
+
+    .msg-row td { text-align: center; padding: 48px; color: var(--text-mid); font-size: 16px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="HeaderImg"><img src="Header.jpeg" alt="EcoDisposables" /></div>
+    <div class="titleNAme"><h1>ECODISPOSABLES</h1></div>
+  </header>
+
+  <nav>
+    <a href="Home.html">Home</a>
+    <a href="Product.html">Products</a>
+    <a href="about us.html">About</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="page-hero">
+    <h2>Your Shopping Cart</h2>
+  </div>
+
+  <div class="cart-wrapper">
+    <div class="cart-table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody id="cartTableBody">
+          <tr class="msg-row"><td colspan="4">Loading your cart...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cart-summary">
+      <div class="grand-total-label">Grand Total: <span>Rs <span id="grandTotal">0</span></span></div>
+      <button class="checkout-btn" onclick="alert('Checkout feature coming soon!')">
+        <i class="fa-solid fa-lock"></i> &nbsp;Proceed to Checkout
+      </button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <img src="logo.png" alt="EcoDisposables Logo" class="footer-logo">
+        <p class="footer-desc">EcoDisposables — eco-friendly tableware for businesses and restaurants.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Useful Links</h3>
+        <ul class="footer-links">
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="Product.html">Products</a></li>
+          <li><a href="returns.html">Returns</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Details</h3>
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-phone"></i><span>0312-1234567</span></li>
+          <li><i class="fa-solid fa-envelope"></i><span>info@ecodisposables.pk</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 EcoDisposables. All rights reserved.</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="cart-frontend.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/AMAN-X12/Enterprise-Ai-customer-assistant-agentic-bot-Saas@main/static/widget.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — EcoDisposables</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,300;0,400;0,600;0,700;0,900;1,400&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="shared.css">
+  <style>
+    .page-hero {
+      text-align: center;
+      padding: 52px 24px 36px;
+      background: linear-gradient(180deg, #c8efd4 0%, var(--green-pale) 100%);
+    }
+    .page-hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(26px, 4vw, 46px);
+      color: var(--green-dark);
+      font-style: italic;
+      margin-bottom: 12px;
+    }
+    .page-hero p {
+      font-size: 16px;
+      color: var(--text-mid);
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+      max-width: 1200px;
+      margin: 48px auto 80px;
+      padding: 0 24px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.3s, box-shadow 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover { transform: translateY(-8px); box-shadow: var(--shadow-md); }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-body {
+      padding: 18px 20px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--green-dark);
+      margin-bottom: 6px;
+    }
+    .card .pack-size {
+      font-size: 13px;
+      color: var(--text-mid);
+      margin-bottom: 12px;
+    }
+    .card .price {
+      font-size: 20px;
+      font-weight: 900;
+      color: var(--green-bright);
+      margin-bottom: 16px;
+    }
+    .card .add-to-cart-btn {
+      margin-top: auto;
+      width: 100%;
+      background: var(--green-dark);
+      color: #fff;
+      padding: 12px 0;
+      border: none;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: 'Raleway', sans-serif;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .card .add-to-cart-btn:hover { background: var(--green-bright); transform: scale(1.02); }
+
+    .loading-msg {
+      text-align: center;
+      grid-column: 1/-1;
+      padding: 60px 0;
+      color: var(--text-mid);
+      font-size: 18px;
+    }
+    .error-msg { color: #c0392b; }
+
+    /* Cart count badge on nav */
+    .cart-badge {
+      background: var(--accent);
+      color: var(--green-dark);
+      border-radius: 50%;
+      font-size: 11px;
+      font-weight: 800;
+      padding: 1px 6px;
+      margin-left: 4px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="HeaderImg">
+      <img src="Header.jpeg" alt="EcoDisposables" />
+    </div>
+    <div class="top-actions">
+      <a href="Form.html" class="action-btn" id="authLink">
+        <i class="fa-solid fa-user"></i>
+        <div class="btn-text">
+          <span class="top-line">Sign in</span>
+          <span class="bot-line" id="authLabel">Account</span>
+        </div>
+      </a>
+      <a href="cart.html" class="action-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <div class="btn-text">
+          <span class="top-line">View</span>
+          <span class="bot-line">Cart</span>
+        </div>
+      </a>
+    </div>
+    <div class="titleNAme"><h1>ECODISPOSABLES</h1></div>
+  </header>
+
+  <nav>
+    <a href="Home.html">Home</a>
+    <a href="Product.html" class="active">Products</a>
+    <a href="about us.html">About</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="page-hero">
+    <h2>Our Products</h2>
+    <p>Find cups, plates, spoons, containers, and packaging solutions — all available for homes, shops, restaurants, and events.</p>
+  </div>
+
+  <div class="products" id="productsContainer">
+    <div class="loading-msg"><i class="fa-solid fa-leaf fa-spin"></i> &nbsp;Loading products...</div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <img src="logo.png" alt="EcoDisposables Logo" class="footer-logo">
+        <p class="footer-desc">EcoDisposables provides high-quality, eco-friendly tableware solutions for businesses and restaurants.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Useful Links</h3>
+        <ul class="footer-links">
+          <li><a href="about us.html">About Us</a></li>
+          <li><a href="cart.html">My Cart</a></li>
+          <li><a href="returns.html">Returns</a></li>
+          <li><a href="Form.html">Sign In</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Details</h3>
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-location-dot"></i><span>123 Street, Islamabad, Pakistan</span></li>
+          <li><i class="fa-solid fa-phone"></i><span>0312-1234567</span></li>
+          <li><i class="fa-solid fa-envelope"></i><span>info@ecodisposables.pk</span></li>
+        </ul>
+        <h3 class="follow-heading">Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 EcoDisposables. All rights reserved.</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="products.js"></script>
+  <script>
+    // Show username if logged in
+    const username = localStorage.getItem("username");
+    if (username) {
+      document.getElementById("authLabel").textContent = username;
+    }
+  </script>
+  <script src="https://cdn.jsdelivr.net/gh/AMAN-X12/Enterprise-Ai-customer-assistant-agentic-bot-Saas@main/static/widget.js"></script>
+</body>
+</html>

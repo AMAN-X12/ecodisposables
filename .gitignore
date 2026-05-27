@@ -1,0 +1,4 @@
+.env
+node_modules/
+DEPLOYMENT_GUIDE.md
+package-lock.json

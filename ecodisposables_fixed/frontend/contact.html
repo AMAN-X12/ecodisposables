@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Eco Disposables</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Rakkas&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="contact.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="HeaderImg">
+            <img src="Header.jpeg" alt="" />
+        </div>
+        <div class="top-actions">
+            <a href="Form.html" class="action-btn">
+                <i class="fa-solid fa-user"></i>
+                <div class="btn-text">
+                    <span class="top-line">Sign in</span>
+                    <span class="bot-line">Account</span>
+                </div>
+            </a>
+
+            <a href="addToCart.html" class="action-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="btn-text">
+                    <span class="top-line">Shop</span>
+                    <span class="bot-line">Here</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="searchBar">What are you looking for ? 🔍 </div>
+
+        <div class="titleNAme">
+            <h1 style="font-weight: normal;">ECODISPOSABLES</h1>
+        </div>
+    </header>
+
+    <nav>
+        <a href="Home.html">Home</a>
+        <!-- <a href="#">Categories</a> -->
+        <a href="Product.html">Product</a>
+        <a href="about us.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="contact-container">
+
+        <h1 class="page-title">Get in Touch</h1>
+        <p class="page-subtitle">We'd love to hear from you. Send us a message or visit us.</p>
+
+        <div class="contact-content">
+
+            <div class="contact-info-box">
+                <h3>Contact Information</h3>
+                <p>Have a question about our eco-friendly products? Call us or drop an email.</p>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>123 Street, Islamabad, Pakistan</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>0312-1234567</span>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>ecodispos@gmail.com</span>
+                </div>
+
+                <div class="social-links">
+                    <h3>Follow Us</h3>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <h3>Send a Message</h3>
+
+                <label>Your Name</label>
+                <input type="text" id="contactName" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="contactEmail" placeholder="Enter your email" required>
+
+                <label>Message</label>
+                <textarea id="contactMessage" rows="5" placeholder="How can we help you?" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <img src="logo.png" alt="EcoDisposables Logo" class="footer-logo">
+                <p class="footer-desc">EcoDisposables provides high-quality, eco-friendly tableware solutions.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Useful Links</h3>
+                <ul class="footer-links">
+                    <li><a href="about us.html">About Us</a></li>
+
+                    <li><a href="cart.html">My Cart</a></li>
+                    <!-- <li><a href="#">Categories</a></li> -->
+                    <li><a href="returns.html">Returns</a></li>
+                    <li> <a href="Form.html">Sign in</a></li>
+                                       </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Detail</h3>
+                <ul class="contact-info">
+                    <li><i class="fa-solid fa-location-dot"></i> <span>123 Street, Islamabad</span></li>
+                    <li><i class="fa-solid fa-phone"></i> <span>0312-1234567</span></li>
+                    <li><i class="fa-solid fa-envelope"></i> <span>ecodispos@gmail.com</span></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+         document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+            alert("Thank you! Your message has been sent to EcoDisposables.");
+            this.reset(); // Clears the form
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/gh/AMAN-X12/Enterprise-Ai-customer-assistant-agentic-bot-Saas@main/static/widget.js"></script>
+
+</body>
+</html>
