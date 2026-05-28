@@ -14,6 +14,8 @@
 **Sustainable Packaging. Delivered.**
 
 <br/>
+<br/>
+
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -27,9 +29,7 @@
 > **Final Year Project** — A full-stack e-commerce web application for eco-friendly disposable products,
 > built for restaurants, food businesses, and everyday consumers in Pakistan.
 
-**[View Live Website](https://AMAN-X12.github.io/ecodisposables/ecodisposables_fixed/frontend/Home.html)**
-
-Backend API: [https://ecodisposables-blue.vercel.app](https://ecodisposables-blue.vercel.app)
+**[View Live Website](https://your-frontend-link.netlify.app)**
 
 <br/>
 
