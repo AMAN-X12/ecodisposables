@@ -14,8 +14,6 @@
 **Sustainable Packaging. Delivered.**
 
 <br/>
-A full-stack e-commerce web application for sustainable disposable food utensils. Built as a Final Year Project for the BS Computer Science program with Node.js, Express, MongoDB, and Vanilla JavaScript.Demonstrating end-to-end web development with a REST API, cloud database, and multi-page frontend.
-<br/>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -29,7 +27,9 @@ A full-stack e-commerce web application for sustainable disposable food utensils
 > **Final Year Project** — A full-stack e-commerce web application for eco-friendly disposable products,
 > built for restaurants, food businesses, and everyday consumers in Pakistan.
 
-**[View Live Website](https://your-frontend-link.netlify.app)**
+**[View Live Website](https://AMAN-X12.github.io/ecodisposables/ecodisposables_fixed/frontend/Home.html)**
+
+Backend API: [https://ecodisposables-blue.vercel.app](https://ecodisposables-blue.vercel.app)
 
 <br/>
 
@@ -41,9 +41,21 @@ A full-stack e-commerce web application for sustainable disposable food utensils
 
 EcoDisposables is a full-stack e-commerce platform that connects businesses and individuals with high-quality, sustainable disposable products — cups, plates, spoons, lunch boxes, straws, and tissue paper.
 
-Built as a final year project, this application demonstrates a complete web development workflow: from database design and REST APIs to a polished multi-page frontend with user authentication and a live shopping cart.
+Built as a final year project, this application demonstrates a complete web development workflow: from database design and REST APIs to a polished, fully responsive multi-page frontend with user authentication and a live shopping cart.
 
 The goal is straightforward — make it easy for businesses to move away from single-use plastic and switch to eco-friendly alternatives through one clean, modern online store.
+
+<br/>
+
+---
+
+## Deployment
+
+| Layer | Platform | URL |
+|---|---|---|
+| Frontend | GitHub Pages | [View Live Website](https://AMAN-X12.github.io/ecodisposables/ecodisposables_fixed/frontend/Home.html) |
+| Backend API | Vercel | [https://ecodisposables-blue.vercel.app](https://ecodisposables-blue.vercel.app) |
+| Database | MongoDB Atlas | Cloud-hosted NoSQL — shared across all environments |
 
 <br/>
 
@@ -53,13 +65,13 @@ The goal is straightforward — make it easy for businesses to move away from si
 
 | Feature | Description |
 |---|---|
-| Product Catalogue | Dynamic product listing fetched live from MongoDB |
+| Product Catalogue | Dynamic product listing fetched live from MongoDB Atlas |
 | User Authentication | Sign up and login with client-side form validation |
 | Shopping Cart | Add to cart, view item quantities and grand totals per user |
+| Fully Responsive | Mobile-first design — works on all screen sizes |
 | Multi-page Frontend | Home, Products, About, Contact, Returns, and Cart pages |
 | RESTful API | Clean Express backend with modular route structure |
 | Cloud Database | MongoDB Atlas with Mongoose schemas |
-| Deployment Ready | Configured for Vercel (backend) and Netlify (frontend) |
 
 <br/>
 
@@ -113,6 +125,7 @@ EcoDisposables/
 
 ### Frontend
 - HTML5, CSS3, Vanilla JavaScript
+- Fully responsive — mobile, tablet, and desktop
 - Google Fonts — Playfair Display + Raleway
 - Font Awesome 6
 
@@ -122,9 +135,9 @@ EcoDisposables/
 - CORS, dotenv
 
 ### Database and Hosting
-- MongoDB Atlas
-- Vercel — backend API
-- Netlify — frontend static hosting
+- MongoDB Atlas — cloud-hosted NoSQL database
+- Vercel — backend REST API hosting
+- GitHub Pages — frontend static hosting
 
 <br/>
 
@@ -140,17 +153,17 @@ EcoDisposables/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/ecodisposables.git
+git clone https://github.com/AMAN-X12/ecodisposables.git
 cd ecodisposables
 ```
 
 ### 2. Configure the backend
 
 ```bash
-cd backend
+cd ecodisposables_fixed/backend
 ```
 
-Create a `.env` file in the `backend` folder:
+Create a `.env` file:
 
 ```env
 MONGODB_URI=your_mongodb_atlas_connection_string
@@ -178,38 +191,11 @@ Open a second terminal in the `backend` folder and run:
 node seed.js
 ```
 
-This inserts all 6 products into the database. Only needs to be run once.
+This inserts all products into the database. Only needs to be run once.
 
 ### 4. Open the frontend
 
-Navigate to the `frontend` folder and open `Home.html` in your browser. The site will automatically connect to `localhost:3000`.
-
-<br/>
-
----
-
-## Deployment
-
-### Backend — Vercel
-
-1. Push this repository to GitHub
-2. Go to [vercel.com](https://vercel.com) and import the repository
-3. Set the **Root Directory** to `backend`
-4. Add the environment variable: `MONGODB_URI` with your Atlas connection string
-5. Deploy and copy the generated URL
-
-### Frontend — Netlify
-
-1. Open `frontend/config.js` and replace the placeholder with your Vercel URL:
-
-```js
-: "https://your-backend.vercel.app";
-```
-
-2. Go to [netlify.com](https://netlify.com), drag and drop the `frontend/` folder
-3. Your site is live immediately with a shareable URL
-
-> Since both local and deployed backends connect to the same MongoDB Atlas cluster, seeding the database locally is sufficient — data will be available on the deployed version without any extra steps.
+Navigate to the `frontend` folder and open `Home.html` in your browser. The site automatically connects to `localhost:3000`.
 
 <br/>
 
@@ -246,7 +232,10 @@ Navigate to the `frontend` folder and open `Home.html` in your browser. The site
 
 ---
 
+## Author
 
+**Hasham Ahmed**
+Final Year Project — Bachelor of Science in Computer Science
 
 <br/>
 

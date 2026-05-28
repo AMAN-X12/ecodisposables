@@ -115,6 +115,20 @@
       margin-left: 4px;
       vertical-align: middle;
     }
+
+    @media (max-width: 768px) {
+      .page-hero { padding: 32px 16px 24px; }
+      .page-hero h2 { font-size: clamp(22px, 6vw, 36px); }
+      .products { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; margin: 28px auto 48px; padding: 0 14px; }
+      .card img { height: 150px; }
+      .card-body { padding: 12px 14px 16px; }
+      .card h3 { font-size: 14px; }
+      .card .price { font-size: 16px; }
+      .card .add-to-cart-btn { font-size: 13px; padding: 10px 0; }
+    }
+    @media (max-width: 480px) {
+      .products { grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 10px; }
+    }
   </style>
 </head>
 <body>

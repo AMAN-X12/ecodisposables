@@ -195,3 +195,104 @@ nav a:hover, nav a.active {
   box-shadow: 0 4px 14px rgba(46,168,78,0.30);
 }
 .btn-primary:hover { background: var(--green-mid); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(46,168,78,0.40); }
+
+/* ============================================
+   MOBILE RESPONSIVENESS — All breakpoints
+   ============================================ */
+
+/* Tablet — 768px and below */
+@media (max-width: 768px) {
+
+  /* Header */
+  .HeaderImg img {
+    height: 220px;
+  }
+
+  .top-actions {
+    top: 10px;
+    right: 12px;
+    gap: 14px;
+    padding: 8px 14px;
+  }
+
+  .btn-text { display: none; }
+
+  .action-btn i { font-size: 20px; }
+
+  .titleNAme h1 {
+    font-size: clamp(22px, 7vw, 44px);
+    letter-spacing: 2px;
+    white-space: normal;
+    text-align: center;
+    padding: 0 12px;
+  }
+
+  /* Nav — horizontal scroll on mobile */
+  nav {
+    gap: 20px;
+    padding: 0 16px;
+    overflow-x: auto;
+    justify-content: flex-start;
+    height: auto;
+    padding: 14px 20px;
+  }
+
+  nav a {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .footer-col {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .footer-logo { width: 150px; }
+}
+
+/* Mobile — 480px and below */
+@media (max-width: 480px) {
+
+  .HeaderImg img {
+    height: 180px;
+  }
+
+  .top-actions {
+    top: 8px;
+    right: 8px;
+    gap: 10px;
+    padding: 6px 12px;
+  }
+
+  .titleNAme {
+    bottom: 12px;
+  }
+
+  .titleNAme h1 {
+    font-size: clamp(18px, 8vw, 32px);
+    letter-spacing: 1px;
+  }
+
+  nav {
+    gap: 16px;
+    padding: 12px 16px;
+  }
+
+  nav a { font-size: 13px; }
+
+  .footer {
+    padding: 40px 16px 20px;
+    margin-top: 48px;
+  }
+
+  .btn-primary {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+}
