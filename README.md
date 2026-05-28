@@ -234,7 +234,7 @@ Navigate to the `frontend` folder and open `Home.html` in your browser. The site
 
 ## Author
 
-**Hasham Ahmed**
+**Amaan khan**
 Final Year Project — Bachelor of Science in Computer Science
 
 <br/>
